@@ -1,0 +1,19 @@
+id,label,n_complete_cases,events,p_value,expected_p_value,status
+lr_all_lrc,Alle Patienten · LRC,195,29,0.008436963624138297,0.008,tolerance_match
+lr_hpvneg_lrc,HPV16-negativ · LRC,130,27,0.05304575793108269,0.053,tolerance_match
+lr_hpvpos_lrc,HPV16-positiv · LRC,65,2,0.9518413660098215,0.952,tolerance_match
+lr_all_dm,Alle Patienten · DM,195,39,0.07494975660408723,0.075,tolerance_match
+lr_hpvneg_dm,HPV16-negativ · DM,130,33,0.2688388732030612,0.269,tolerance_match
+lr_hpvpos_dm,HPV16-positiv · DM,65,6,0.8180443913707863,0.818,tolerance_match
+lr_all_os,Alle Patienten · OS,195,66,0.08867246933226498,0.089,tolerance_match
+lr_hpvneg_os,HPV16-negativ · OS,130,56,0.42296482670035707,0.423,tolerance_match
+lr_hpvpos_os,HPV16-positiv · OS,65,10,0.6154952357992326,0.615,tolerance_match
+lr_oro_lrc,Oropharynx · LRC,113,11,0.09045309808234164,0.009,mismatch
+lr_oro_hpvneg_lrc,Oropharynx + HPV16-negativ · LRC,58,10,0.15661822454494606,0.157,tolerance_match
+lr_oro_hpvpos_lrc,Oropharynx + HPV16-positiv · LRC,55,1,0.31731050786291115,0.317,tolerance_match
+lr_oro_dm,Oropharynx · DM,113,13,0.41675329885440626,0.417,tolerance_match
+lr_oro_hpvneg_dm,Oropharynx + HPV16-negativ · DM,58,10,0.5450515397795128,0.545,tolerance_match
+lr_oro_hpvpos_dm,Oropharynx + HPV16-positiv · DM,55,3,0.46378919570307375,0.464,tolerance_match
+lr_oro_os,Oropharynx · OS,113,32,0.22456927894637127,0.225,tolerance_match
+lr_oro_hpvneg_os,Oropharynx + HPV16-negativ · OS,58,24,0.36128703395053174,0.361,tolerance_match
+lr_oro_hpvpos_os,Oropharynx + HPV16-positiv · OS,55,8,0.6893924400552651,0.689,tolerance_match
