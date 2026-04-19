@@ -1,0 +1,14 @@
+id,label,row_level,col_level,count,status
+ct_cd44_hpv16,CD44Int01 × HPV16,CD44 neg,HPV16 = 0,14.0,match
+ct_cd44_hpv16,CD44Int01 × HPV16,CD44 neg,HPV16 = 1,30.0,match
+ct_cd44_hpv16,CD44Int01 × HPV16,CD44 pos,HPV16 = 0,116.0,match
+ct_cd44_hpv16,CD44Int01 × HPV16,CD44 pos,HPV16 = 1,35.0,match
+ct_cd44_p16_proxy_for_p53,CD44Int01 × p16 (proxy for p53-labelled figure),CD44 neg,p16 = 0,13.0,not_verifiable
+ct_cd44_p16_proxy_for_p53,CD44Int01 × p16 (proxy for p53-labelled figure),CD44 neg,p16 = 1,29.0,not_verifiable
+ct_cd44_p16_proxy_for_p53,CD44Int01 × p16 (proxy for p53-labelled figure),CD44 pos,p16 = 0,104.0,not_verifiable
+ct_cd44_p16_proxy_for_p53,CD44Int01 × p16 (proxy for p53-labelled figure),CD44 pos,p16 = 1,45.0,not_verifiable
+ct_cd44_lrrk,CD44Int01 × LRRK,CD44 neg,LRRK = 0,43.0,match
+ct_cd44_lrrk,CD44Int01 × LRRK,CD44 neg,LRRK = 1,1.0,match
+ct_cd44_lrrk,CD44Int01 × LRRK,CD44 pos,LRRK = 0,123.0,match
+ct_cd44_lrrk,CD44Int01 × LRRK,CD44 pos,LRRK = 1,28.0,match
+ct_cd44_lrrk,CD44Int01 × LRRK,metrics,sensitivity,0.9655172413793104,match

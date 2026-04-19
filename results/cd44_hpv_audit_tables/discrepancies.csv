@@ -1,0 +1,23 @@
+id,category,label,status,reason
+ct_cd44_p16_proxy_for_p53,crosstabs,CD44Int01 × p16 (proxy for p53-labelled figure),not_verifiable,"The source figure reports p53, but the current CSV only contains p16. The audit therefore reports p16 counts and marks the comparison as not directly verifiable."
+lr_oro_lrc,logrank,Oropharynx · LRC,mismatch,p_value: actual 0.090 vs expected 0.009.
+uv_hpvneg_lrc,univariable_cox,HPV16-negativ · LRC,mismatch,hr: actual 26842897.811 vs expected 5.210.
+uv_hpvneg_dm,univariable_cox,HPV16-negativ · DM,mismatch,hr: actual 2.196 vs expected 1.490.
+uv_hpvneg_os,univariable_cox,HPV16-negativ · OS,mismatch,hr: actual 1.451 vs expected 1.160.
+uv_hpvpos_lrc,univariable_cox,HPV16-positiv · LRC,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_hpvpos_dm,univariable_cox,HPV16-positiv · DM,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_hpvpos_os,univariable_cox,HPV16-positiv · OS,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_lrc,univariable_cox,Oropharynx · LRC,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvneg_lrc,univariable_cox,Oropharynx + HPV16-negativ · LRC,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvpos_lrc,univariable_cox,Oropharynx + HPV16-positiv · LRC,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_dm,univariable_cox,Oropharynx · DM,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvneg_dm,univariable_cox,Oropharynx + HPV16-negativ · DM,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvpos_dm,univariable_cox,Oropharynx + HPV16-positiv · DM,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_os,univariable_cox,Oropharynx · OS,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvneg_os,univariable_cox,Oropharynx + HPV16-negativ · OS,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+uv_oro_hpvpos_os,univariable_cox,Oropharynx + HPV16-positiv · OS,not_verifiable,No expected manuscript or figure value stored in the spec for this check.
+mv_all_lrc,multivariable_cox,Alle Patienten · multivariables Cox-Modell fuer LRC,mismatch,Mundhöhle.hr: actual 2.907 vs expected 2.110.
+mv_all_dm,multivariable_cox,Alle Patienten · multivariables Cox-Modell fuer DM,mismatch,Mundhöhle.hr: actual 0.611 vs expected 2.120.
+mv_all_os,multivariable_cox,Alle Patienten · multivariables Cox-Modell fuer OS,mismatch,Mundhöhle.hr: actual 2.281 vs expected 1.680.
+mv_hpvneg_dm,multivariable_cox,HPV16-negativ · multivariables Cox-Modell fuer DM,mismatch,CD44Int01.hr: actual 2.430 vs expected 1.640.
+mv_hpvneg_os,multivariable_cox,HPV16-negativ · multivariables Cox-Modell fuer OS,mismatch,CD44Int01.ci_high: actual 3.303 vs expected 2.190.
